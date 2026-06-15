@@ -1,0 +1,104 @@
+#items-to-find {
+    display: flex;
+    flex-direction: row;
+}
+
+#cloud {
+    width: 150px;
+    height: 150px;
+    border: 10px solid  antiquewhite;
+
+}
+
+#flower {
+    width: 150px;
+    height: 150px;
+    border: 10px solid  antiquewhite;
+
+}
+
+#house {
+    width: 150px;
+    height: 150px; 
+    border: 10px solid  antiquewhite;
+
+}
+
+#top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#both-photo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#sign-in-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+#original-photo {
+    width: 500px;
+    height: 500px
+}
+
+
+
+.cell {
+    border: 1px solid black;
+    z-index: 3;
+    background-color: rgba(255, 235, 205, 0.002);
+    border: 1px solid rgba(0, 0, 0, 0);
+}
+
+#original-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+}
+
+
+
+#hidden {
+    display: none;
+}
+#changed-image-container {
+    width: 500px;
+    height: 500px;
+}
+
+#second-changed-photo-container {
+    position: relative; /* IMPORTANT */
+    width: 500px;
+    height: 500px;
+}
+
+#changed-photo {
+    width: 500px;
+    height: 500px;
+    display: block;
+}
+
+#tile-container {
+    position: absolute; /* overlay */
+    top: 0;
+    left: 0;
+
+    width: 500px;
+    height: 500px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    z-index: 10;
+}

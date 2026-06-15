@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Where's Waldo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+  </head>
+<body id="sign-in-body">
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+<header>
+</header>
+<div id="top">
+  <h1>Spot the difference.</h1>
+  <p>Can you spot all the differences between the oridinal and the changed photo? Click and chose the changes on the changed photo</p>
+  <div><strong>Stopwatch: </strong><div id="stopwatch"></div>
+  <div id="win-button"> </div>
+  <div id="win-popup"></div>
+
+</div>
+<br>
+<div id="both-photo-container">
+  <div id="original-image-container">
+    <p><strong>Original Photo</strong></p>
+    <img id="original-photo" src="./STD1.jpg" alt="STD"></img>
+  </div>
+  <p><strong>changed photo</strong></p>
+  <div id="changed-image-container" class="dropdown">
+    <div id="second-changed-photo-container">
+       <img id="changed-photo" src="./STD2.jpg" alt="STD"></img>
+       <div id="tile-container"></div>
+    </div>
+  </div> 
+</div>
+</body>
