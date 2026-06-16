@@ -13,7 +13,7 @@ require('dotenv').config()
 
 const mongoose = require("mongoose");
 mongoose.set("strictQuery", false);
-const mongoDB = "mongodb+srv://Poddyman0:Gzcbsjs5@cluster0.ey9rk4y.mongodb.net/odin-wheres-waldo?appName=Cluster0"
+const mongoDB = process.env.MONGO_URI
 // may need to change node version
 main().catch((err) => console.log(err));
 async function main() {
@@ -37,7 +37,7 @@ app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'frontend')));
 
 app.use(cors({
   origin: "*",

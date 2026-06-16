@@ -10,7 +10,7 @@ function startGame() {
     let createGame = {
 
     }
-    fetch('http://localhost:3000/spotTheDifferenceApp/game/post', {
+    fetch('/spotTheDifferenceApp/game/post', {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
@@ -162,7 +162,7 @@ function checkItem (item, coordinates) {
                     itemName: `${item}`,
                     coordinates: `${coordinates}`
                 }
-                fetch(`http://localhost:3000/spotTheDifferenceApp/game/put/${gameID}/gameupdateitems`, {
+                fetch(`/spotTheDifferenceApp/game/put/${gameID}/gameupdateitems`, {
                     method: 'POST',
                     headers: {
                     'Content-Type': 'application/json',
@@ -188,7 +188,7 @@ function isAllItemsFound () {
     const gameID = localStorage.getItem('gameID');
     console.log("gameID", gameID)
     let itemObject = {}
-    fetch(`http://localhost:3000/spotTheDifferenceApp/game/put/${gameID}/getitemsfound`, {
+    fetch(`/spotTheDifferenceApp/game/put/${gameID}/getitemsfound`, {
         method: 'POST',
         headers: {
         'Content-Type': 'application/json',
@@ -213,7 +213,7 @@ function stopGame () {
     const gameID = localStorage.getItem('gameID');
     console.log("gameID", gameID)
     let itemObject = {}
-    fetch(`http://localhost:3000/spotTheDifferenceApp/game/put/${gameID}/gameupdateendtime`, {
+    fetch(`/spotTheDifferenceApp/game/put/${gameID}/gameupdateendtime`, {
         method: 'POST',
         headers: {
         'Content-Type': 'application/json',
@@ -280,7 +280,7 @@ function checkWin (time) {
             let nameObject = {
                 name: `${winnername}`
             }
-            fetch(`http://localhost:3000/spotTheDifferenceApp/game/put/${gameID}/gameupdateusername`, {
+            fetch(`/spotTheDifferenceApp/game/put/${gameID}/gameupdateusername`, {
                 method: 'POST',
                 headers: {
                 'Content-Type': 'application/json',
